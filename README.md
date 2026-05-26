@@ -1,4 +1,4 @@
-[index.html](https://github.com/user-attachments/files/28071467/index.html)
+https://lovable.dev/projects/fad55ce4-976a-4ad6-bb3b-5631e9bd7874[index.html](https://github.com/user-attachments/files/28071467/index.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
